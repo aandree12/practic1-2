@@ -49,7 +49,7 @@ function renderProducts(products) {
                 <div class="product-card__price">${product.price.toLocaleString()} ₽</div>
                 <div class="product-card__buttons">
                     <button class="product-card__button" onclick="addToCart(${product.id}, '${product.name}')">
-                        🛒 В корзину
+                        В корзину
                     </button>
                     <button class="product-card__button product-card__button--details" onclick="showDetails(${product.id})">
                         Подробнее
