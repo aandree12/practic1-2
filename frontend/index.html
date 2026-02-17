@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Магазин товаров | Практическая работа №1 и №2</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <header class="header">
+        <h1 class="header__title">🛍️ Интернет-магазин</h1>
+        <p class="header__subtitle">Товары загружаются из API (Express + Node.js)</p>
+    </header>
+
+    <main>
+        <!-- Секция с товарами -->
+        <section class="products">
+            <h2 class="products__title">Каталог товаров</h2>
+            
+            <!-- Контейнер для карточек товаров -->
+            <div class="products__grid" id="products-container">
+                <div class="loading">Загрузка товаров...</div>
+            </div>
+        </section>
+
+        <!-- Секция для демонстрации SASS-возможностей (Практическая №1) -->
+        <section class="demo">
+            <h2 class="demo__title">Демонстрация SASS</h2>
+            <p class="demo__subtitle">Переменные, миксины, вложенность</p>
+            
+            <div class="demo-card">
+                <h3 class="demo-card__title">Пример карточки (SASS)</h3>
+                <p class="demo-card__description">Эта карточка стилизована с использованием:</p>
+                <ul class="demo-card__list">
+                    <li>✅ Переменные ($primary-color, $secondary-color)</li>
+                    <li>✅ Миксины (@mixin button-style, @mixin card-hover)</li>
+                    <li>✅ Вложенность (&__title, &__button)</li>
+                </ul>
+                <div class="demo-card__buttons">
+                    <button class="demo-card__button demo-card__button--primary">Primary</button>
+                    <button class="demo-card__button demo-card__button--secondary">Secondary</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Практическая работа №1: CSS-препроцессоры (SASS)</p>
+        <p>Практическая работа №2: Node.js + Express API</p>
+        <p>© 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
