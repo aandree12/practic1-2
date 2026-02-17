@@ -52,7 +52,7 @@ function renderProducts(products) {
                         🛒 В корзину
                     </button>
                     <button class="product-card__button product-card__button--details" onclick="showDetails(${product.id})">
-                        ℹ️ Подробнее
+                        Подробнее
                     </button>
                 </div>
             </div>
@@ -67,7 +67,7 @@ function showError(message) {
     const container = document.getElementById('products-container');
     container.innerHTML = `
         <div class="loading" style="color: #e74c3c;">
-            ❌ ${message}
+            ${message}
             <br>
             <small style="font-size: 14px;">Запустите бэкенд: cd backend && npm run dev</small>
         </div>
@@ -76,7 +76,7 @@ function showError(message) {
 
 // Функция добавления в корзину
 function addToCart(id, name) {
-    alert(`✅ Товар "${name}" добавлен в корзину!\nID: ${id}`);
+    alert(`Товар "${name}" добавлен в корзину!\nID: ${id}`);
 }
 
 // Функция показа деталей товара
@@ -88,10 +88,10 @@ async function showDetails(id) {
         if (result.success) {
             const p = result.data;
             alert(`
-                🏷️ ${p.name}
-                💰 ${p.price.toLocaleString()} ₽
-                📝 ${p.description}
-                🆔 ID: ${p.id}
+                ${p.name}
+                ${p.price.toLocaleString()} ₽
+                ${p.description}
+                ID: ${p.id}
             `);
         }
     } catch (error) {
